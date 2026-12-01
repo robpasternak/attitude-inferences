@@ -1,0 +1,630 @@
+{
+    "attitudes": {
+        "want": {
+            "non_3s": "want",
+            "3s": "wants",
+            "past": "wanted",
+            "clause_type": "nonfin"
+        },
+        "believe": {
+            "non_3s": "believe",
+            "3s": "believes",
+            "past": "believed",
+            "clause_type": "fin"
+        },
+        "think": {
+            "non_3s": "think",
+            "3s": "thinks",
+            "past": "thought",
+            "clause_type": "fin"
+        },
+        "know": {
+            "non_3s": "know",
+            "3s": "knows",
+            "past": "knew",
+            "clause_type": "fin"
+        },
+        "hope": {
+            "non_3s": "hope",
+            "3s": "hopes",
+            "past": "hoped",
+            "clause_type": "fin"
+        },
+        "doubt": {
+            "non_3s": "doubt",
+            "3s": "doubts",
+            "past": "doubted",
+            "clause_type": "fin"
+        },
+        "deny": {
+            "non_3s": "deny",
+            "3s": "denies",
+            "past": "denied",
+            "clause_type": "fin"
+        }
+    },
+    "emb_verbs": {
+        "buy": {
+            "fin_tense": "past",
+            "fin": {
+                "non_3s": "bought",
+                "3s": "bought"
+            },
+            "nonfin": "buy",
+            "obj_noun": [
+                "dog",
+                "cat",
+                "house",
+                "car",
+                "book",
+                "desk",
+                "table",
+                "motorcycle",
+                "boat",
+                "computer",
+                "bed",
+                "statue",
+                "lamp",
+                "chair",
+                "apple",
+                "banana",
+                "lemon",
+                "peach",
+                "sandwich",
+                "potato",
+                "dessert",
+                "lunch",
+                "dinner",
+                "breakfast"
+            ]
+        },
+        "own": {
+            "fin_tense": "present",
+            "fin": {
+                "non_3s": "own",
+                "3s": "owns"
+            },
+            "nonfin": "own",
+            "obj_noun": [
+                "dog",
+                "cat",
+                "house",
+                "car",
+                "book",
+                "desk",
+                "table",
+                "motorcycle",
+                "boat",
+                "computer",
+                "bed",
+                "statue",
+                "lamp",
+                "chair"
+            ]
+        },
+        "sell": {
+            "fin_tense": "past",
+            "fin": {
+                "non_3s": "sold",
+                "3s": "sold"
+            },
+            "nonfin": "sell",
+            "obj_noun": [
+                "dog",
+                "cat",
+                "house",
+                "car",
+                "book",
+                "desk",
+                "table",
+                "motorcycle",
+                "boat",
+                "computer",
+                "bed",
+                "statue",
+                "lamp",
+                "chair",
+                "apple",
+                "banana",
+                "lemon",
+                "peach",
+                "sandwich",
+                "potato",
+                "dessert",
+                "lunch",
+                "dinner",
+                "breakfast"
+            ]
+        },
+        "greet": {
+            "fin_tense": "past",
+            "fin": {
+                "non_3s": "greeted",
+                "3s": "greeted"
+            },
+            "nonfin": "greet",
+            "obj_noun": [
+                "dog",
+                "cat",
+                "student",
+                "teacher",
+                "child",
+                "artist",
+                "lawyer",
+                "doctor",
+                "nurse"
+            ]
+        },
+        "like": {
+            "fin_tense": "present",
+            "fin": {
+                "non_3s": "like",
+                "3s": "likes"
+            },
+            "nonfin": "like",
+            "obj_noun": [
+                "dog",
+                "cat",
+                "student",
+                "teacher",
+                "child",
+                "artist",
+                "lawyer",
+                "doctor",
+                "nurse",
+                "house",
+                "car",
+                "book",
+                "desk",
+                "table",
+                "motorcycle",
+                "boat",
+                "computer",
+                "bed",
+                "statue",
+                "lamp",
+                "chair"
+            ]
+        },
+        "love": {
+            "fin_tense": "present",
+            "fin": {
+                "non_3s": "love",
+                "3s": "loves"
+            },
+            "nonfin": "love",
+            "obj_noun": [
+                "dog",
+                "cat",
+                "student",
+                "teacher",
+                "child",
+                "artist",
+                "lawyer",
+                "doctor",
+                "nurse",
+                "house",
+                "car",
+                "book",
+                "desk",
+                "table",
+                "motorcycle",
+                "boat",
+                "computer",
+                "bed",
+                "statue",
+                "lamp",
+                "chair"
+            ]
+        },
+        "hate": {
+            "fin_tense": "present",
+            "fin": {
+                "non_3s": "hate",
+                "3s": "hates"
+            },
+            "nonfin": "hate",
+            "obj_noun": [
+                "dog",
+                "cat",
+                "student",
+                "teacher",
+                "child",
+                "artist",
+                "lawyer",
+                "doctor",
+                "nurse",
+                "house",
+                "car",
+                "book",
+                "desk",
+                "table",
+                "motorcycle",
+                "boat",
+                "computer",
+                "bed",
+                "statue",
+                "lamp",
+                "chair"
+            ]
+        },
+        "build": {
+            "fin_tense": "past",
+            "fin": {
+                "non_3s": "built",
+                "3s": "built"
+            },
+            "nonfin": "build",
+            "obj_noun": [
+                "car",
+                "desk",
+                "table",
+                "motorcycle",
+                "boat",
+                "computer",
+                "bed",
+                "statue",
+                "lamp",
+                "chair"
+            ]
+        },
+        "destroy": {
+            "fin_tense": "past",
+            "fin": {
+                "non_3s": "destroyed",
+                "3s": "destroyed"
+            },
+            "nonfin": "destroy",
+            "obj_noun": [
+                "car",
+                "desk",
+                "table",
+                "motorcycle",
+                "boat",
+                "computer",
+                "bed",
+                "statue",
+                "lamp",
+                "chair"
+            ]
+        },
+        "eat": {
+            "fin_tense": "past",
+            "fin": {
+                "non_3s": "ate",
+                "3s": "ate"
+            },
+            "nonfin": "eat",
+            "obj_noun": [
+                "apple",
+                "banana",
+                "lemon",
+                "peach",
+                "sandwich",
+                "potato",
+                "dessert",
+                "lunch",
+                "dinner",
+                "breakfast"
+            ]
+        },
+        "have": {
+            "fin_tense": "present",
+            "fin": {
+                "non_3s": "have",
+                "3s": "has"
+            },
+            "nonfin": "have",
+            "obj_noun": [
+                "dog",
+                "cat",
+                "house",
+                "car",
+                "book",
+                "desk",
+                "table",
+                "motorcycle",
+                "boat",
+                "computer",
+                "bed",
+                "statue",
+                "lamp",
+                "chair",
+                "apple",
+                "banana",
+                "lemon",
+                "peach",
+                "sandwich",
+                "potato"
+            ]
+        }
+    },
+    "nouns": {
+        "dog": {
+            "singular": "dog",
+            "plural": "dogs",
+            "adj_cats": ["personality", "size"]
+        },
+        "cat": {
+            "singular": "cat",
+            "plural": "cats",
+            "adj_cats": ["personality", "size"]
+        },
+        "house": {
+            "singular": "house",
+            "plural": "houses",
+            "adj_cats": ["color", "price", "size"]
+        },
+        "car": {
+            "singular": "car",
+            "plural": "cars",
+            "adj_cats": ["color", "price", "size"]
+        },
+        "book": {
+            "singular": "book",
+            "plural": "books",
+            "adj_cats": ["color", "price", "size"]
+        },
+        "desk": {
+            "singular": "desk",
+            "plural": "desks",
+            "adj_cats": ["color", "price", "size"]
+        },
+        "table": {
+            "singular": "table",
+            "plural": "tables",
+            "adj_cats": ["color", "price", "size"]
+        },
+        "motorcycle": {
+            "singular": "table",
+            "plural": "tables",
+            "adj_cats": ["color", "price", "size"]
+        },
+        "boat": {
+            "singular": "boat",
+            "plural": "boats",
+            "adj_cats": ["color", "price", "size"]
+        },
+        "computer": {
+            "singular": "computer",
+            "plural": "computers",
+            "adj_cats": ["price", "size"]
+        },
+        "bed": {
+            "singular": "bed",
+            "plural": "beds",
+            "adj_cats": ["color", "price", "size"]
+        },
+        "statue": {
+            "singular": "statue",
+            "plural": "statues",
+            "adj_cats": ["color", "price", "size"]
+        },
+        "lamp": {
+            "singular": "lamp",
+            "plural": "lamps",
+            "adj_cats": ["color", "price", "size"]
+        },
+        "chair": {
+            "singular": "chair",
+            "plural": "chairs",
+            "adj_cats": ["color", "price", "size"]
+        },
+        "apple": {
+            "singular": "apple",
+            "plural": "apples",
+            "adj_cats": ["price", "size"]
+        },
+        "banana": {
+            "singular": "banana",
+            "plural": "bananas",
+            "adj_cats": ["price", "size"]
+        },
+        "lemon": {
+            "singular": "lemon",
+            "plural": "lemons",
+            "adj_cats": ["price", "size"]
+        },
+        "peach": {
+            "singular": "peach",
+            "plural": "peaches",
+            "adj_cats": ["price", "size"]
+        },
+        "sandwich": {
+            "singular": "sandwich",
+            "plural": "sandwiches",
+            "adj_cats": ["price", "size"]
+        },
+        "potato": {
+            "singular": "potato",
+            "plural": "potatoes",
+            "adj_cats": ["price", "size"]
+        },
+        "dessert": {
+            "singular": "dessert",
+            "plural": "desserts",
+            "adj_cats": ["price", "size"]
+        },
+        "lunch": {
+            "singular": "lunch",
+            "plural": "lunches",
+            "adj_cats": ["price", "size"]
+        },
+        "dinner": {
+            "singular": "dinner",
+            "plural": "dinners",
+            "adj_cats": ["price", "size"]
+        },
+        "breakfast": {
+            "singular": "breakfast",
+            "plural": "breakfasts",
+            "adj_cats": ["price", "size"]
+        },
+        "student": {
+            "singular": "student",
+            "plural": "students",
+            "adj_cats": ["personality"]
+        },
+        "teacher": {
+            "singular": "teacher",
+            "plural": "teachers",
+            "adj_cats": ["personality"]
+        },
+        "child": {
+            "singular": "child",
+            "plural": "children",
+            "adj_cats": ["personality"]
+        },
+        "artist": {
+            "singular": "artist",
+            "plural": "artists",
+            "adj_cats": ["personality"]
+        },
+        "lawyer": {
+            "singular": "lawyer",
+            "plural": "lawyers",
+            "adj_cats": ["personality"]
+        },
+        "doctor": {
+            "singular": "doctor",
+            "plural": "doctors",
+            "adj_cats": ["personality"]
+        },
+        "nurse": {
+            "singular": "nurse",
+            "plural": "nurses",
+            "adj_cats": ["personality"]
+        }
+    },
+    "adjs": {
+        "personality": [
+            "happy",
+            "sad",
+            "angry",
+            "shy",
+            "joyful",
+            "bashful",
+            "anxious",
+            "lazy",
+            "energetic"
+        ],
+        "color": [
+            "red",
+            "orange",
+            "yellow",
+            "green",
+            "blue",
+            "purple",
+            "black",
+            "white",
+            "brown"
+        ],
+        "price": [
+            "expensive",
+            "inexpensive",
+            "cheap",
+            "pricey",
+            "valuable"
+        ],
+        "size": [
+            "big",
+            "large",
+            "small",
+            "tiny",
+            "huge",
+            "enormous"
+        ]
+    },
+    "names": {
+        "james": {
+            "name": "James",
+            "pro_nom": "he",
+            "pro_acc": "him"
+        },
+        "john": {
+            "name": "John",
+            "pro_nom": "he",
+            "pro_acc": "him"
+        },
+        "robert": {
+            "name": "Robert",
+            "pro_nom": "he",
+            "pro_acc": "him"
+        },
+        "michael": {
+            "name": "Michael",
+            "pro_nom": "he",
+            "pro_acc": "him"
+        },
+        "david": {
+            "name": "David",
+            "pro_nom": "he",
+            "pro_acc": "him"
+        },
+        "richard": {
+            "name": "Richard",
+            "pro_nom": "he",
+            "pro_acc": "him"
+        },
+        "charles": {
+            "name": "Charles",
+            "pro_nom": "he",
+            "pro_acc": "him"
+        },
+        "joseph": {
+            "name": "Joseph",
+            "pro_nom": "he",
+            "pro_acc": "him"
+        },
+        "thomas": {
+            "name": "Thomas",
+            "pro_nom": "he",
+            "pro_acc": "him"
+        },
+        "mary": {
+            "name": "Mary",
+            "pro_nom": "she",
+            "pro_acc": "her"
+        },
+        "patricia": {
+            "name": "Patricia",
+            "pro_nom": "she",
+            "pro_acc": "her"
+        },
+        "linda": {
+            "name": "Linda",
+            "pro_nom": "she",
+            "pro_acc": "her"
+        },
+        "barbara": {
+            "name": "Barbara",
+            "pro_nom": "she",
+            "pro_acc": "her"
+        },
+        "beth": {
+            "name": "Beth",
+            "pro_nom": "she",
+            "pro_acc": "her"
+        },
+        "jen": {
+            "name": "Jen",
+            "pro_nom": "she",
+            "pro_acc": "her"
+        },
+        "sue": {
+            "name": "Sue",
+            "pro_nom": "she",
+            "pro_acc": "her"
+        },
+        "margaret": {
+            "name": "Margaret",
+            "pro_nom": "she",
+            "pro_acc": "her"
+        },
+        "dorothy": {
+            "name": "Dorothy",
+            "pro_nom": "she",
+            "pro_acc": "her"
+        }
+    }
+}

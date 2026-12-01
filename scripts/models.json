@@ -1,0 +1,171 @@
+{
+    "gemma_4_E2B_base": {
+        "model_name": "google/gemma-4-E2B",
+        "model_kwargs": {
+            "instruct": false,
+            "model_type": "hf_general"
+        }
+    },
+    "gemma_4_E2B_inst": {
+        "model_name": "google/gemma-4-E2B-it",
+        "model_kwargs": {
+            "instruct": true,
+            "model_type": "hf_general"
+        }
+    },
+    "gemma_4_E4B_base": {
+        "model_name": "google/gemma-4-E4B",
+        "model_kwargs": {
+            "instruct": false,
+            "model_type": "hf_general"
+        }
+    },
+    "gemma_4_E4B_inst": {
+        "model_name": "google/gemma-4-E4B-it",
+        "model_kwargs": {
+            "instruct": true,
+            "model_type": "hf_general"
+        }
+    },
+    "gemma_4_12B_base": {
+        "model_name": "google/gemma-4-12B",
+        "model_kwargs": {
+            "instruct": false,
+            "model_type": "hf_general"
+        }
+    },
+    "gemma_4_12B_inst": {
+        "model_name": "google/gemma-4-12B-it",
+        "model_kwargs": {
+            "instruct": true,
+            "model_type": "hf_general"
+        }
+    },
+    "gemma_4_26B_A4B_base": {
+        "model_name": "google/gemma-4-26B-A4B",
+        "model_kwargs": {
+            "instruct": false,
+            "model_type": "hf_general"
+        }
+    },
+    "gemma_4_26B_A4B_inst": {
+        "model_name": "google/gemma-4-26B-A4B-it",
+        "model_kwargs": {
+            "instruct": true,
+            "model_type": "hf_general"
+        }
+    },
+    "gemma_4_31B_base": {
+        "model_name": "google/gemma-4-31B",
+        "model_kwargs": {
+            "instruct": false,
+            "model_type": "hf_general"
+        }
+    },
+    "gemma_4_31B_inst": {
+        "model_name": "google/gemma-4-31B-it",
+        "model_kwargs": {
+            "instruct": true,
+            "model_type": "hf_general"
+        }
+    },
+    "qwen35_0.8B_base": {
+        "model_name": "Qwen/Qwen3.5-0.8B-Base",
+        "model_kwargs": {
+            "instruct": false,
+            "model_type": "hf_general"
+        }
+    },
+    "qwen35_0.8B_inst": {
+        "model_name": "Qwen/Qwen3.5-0.8B",
+        "model_kwargs": {
+            "instruct": true,
+            "model_type": "hf_general",
+            "is_thinking_model": true
+        }
+    },
+    "qwen35_2B_base": {
+        "model_name": "Qwen/Qwen3.5-2B-Base",
+        "model_kwargs": {
+            "instruct": false,
+            "model_type": "hf_general"
+        }
+    },
+    "qwen35_2B_inst": {
+        "model_name": "Qwen/Qwen3.5-2B",
+        "model_kwargs": {
+            "instruct": true,
+            "model_type": "hf_general",
+            "is_thinking_model": true
+        }
+    },
+    "qwen35_4B_base": {
+        "model_name": "Qwen/Qwen3.5-4B-Base",
+        "model_kwargs": {
+            "instruct": false,
+            "model_type": "hf_general"
+        }
+    },
+    "qwen35_4B_inst": {
+        "model_name": "Qwen/Qwen3.5-4B",
+        "model_kwargs": {
+            "instruct": true,
+            "model_type": "hf_general",
+            "is_thinking_model": true
+        }
+    },
+    "qwen35_9B_base": {
+        "model_name": "Qwen/Qwen3.5-9B-Base",
+        "model_kwargs": {
+            "instruct": false,
+            "model_type": "hf_general"
+        }
+    },
+    "qwen35_9B_inst": {
+        "model_name": "Qwen/Qwen3.5-9B",
+        "model_kwargs": {
+            "instruct": true,
+            "model_type": "hf_general",
+            "is_thinking_model": true
+        }
+    },
+    "qwen35_27B_inst": {
+        "model_name": "Qwen/Qwen3.5-27B",
+        "model_kwargs": {
+            "instruct": true,
+            "model_type": "hf_general",
+            "is_thinking_model": true
+        }
+    },
+    "qwen35_35B_A3B_base": {
+        "model_name": "Qwen/Qwen3.5-35B-A3B-Base",
+        "model_kwargs": {
+            "instruct": false,
+            "model_type": "hf_general"
+        }
+    },
+    "qwen35_35B_A3B_inst": {
+        "model_name": "Qwen/Qwen3.5-35B-A3B",
+        "model_kwargs": {
+            "instruct": true,
+            "model_type": "hf_general",
+            "is_thinking_model": true
+        }
+    },
+    "qwen35_122B_A10B_inst": {
+        "model_name": "Qwen/Qwen3.5-122B-A10B",
+        "model_kwargs": {
+            "instruct": true,
+            "model_type": "hf_general",
+            "is_thinking_model": true
+        }
+    },
+    "qwen35_122B_A10B_inst_fp8": {
+        "model_name": "Qwen/Qwen3.5-122B-A10B-FP8",
+        "model_kwargs": {
+            "instruct": true,
+            "model_type": "hf_general",
+            "is_thinking_model": true
+        }
+    }
+}
