@@ -233,7 +233,8 @@ def construct_veridicality_dataset(seed_path: Path, output_csv_path: Path, num_i
         for attitude in attitudes:
             att_data = seed_data["attitudes"][attitude]
             att_form = att_data["past"]
-            prefix = f"{name} {att_form} that {emb_subj} {emb_verb_form} a {adj} {obj_noun['singular']},"
+            obj_np = add_article_to_np(f"{adj} {obj_noun['singular']}")
+            prefix = f"{name} {att_form} that {emb_subj} {emb_verb_form} {obj_np},"
             gen = f" but {emb_subj} didn't."
             sub_data = [[attitude, prefix, gen]]
             data = pd.concat([data, pd.DataFrame(columns = ["attitude",
