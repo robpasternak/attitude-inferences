@@ -11,3 +11,4 @@ wheels/
 
 # Other
 copy_images.sh
+*.DS_Store
